@@ -1,0 +1,85 @@
+:root {
+  /* City of Austin brand colors extracted from the Austin Brand Guidelines portal. */
+  --coa-color-logo-blue: #44499C;
+  --coa-color-logo-green: #009F4D;
+  --coa-color-faded-white: #F7F6F5;
+  --coa-color-compliant-green: #008743;
+  --coa-color-dark-blue: #22254E;
+  --coa-color-dark-green: #005027;
+  --coa-color-light-blue: #DCF2FD;
+  --coa-color-light-green: #DFF0E3;
+  --coa-color-red: #F83125;
+  --coa-color-orange: #FF8F00;
+  --coa-color-yellow: #FFC600;
+  --coa-color-cyan: #009CDE;
+  --coa-color-purple: #9F3CC9;
+  --coa-color-light-gray: #C6C5C4;
+  --coa-color-brown: #8F5201;
+  --coa-color-dark-gray: #636262;
+  --coa-color-black: #000000;
+  --coa-color-white: #ffffff;
+
+  /* Semantic aliases. */
+  --coa-brand-primary: var(--coa-color-logo-blue);
+  --coa-brand-secondary: var(--coa-color-logo-green);
+  --coa-brand-secondary-accessible: var(--coa-color-compliant-green);
+  --coa-bg-page: var(--coa-color-faded-white);
+  --coa-bg-surface: var(--coa-color-white);
+  --coa-text-primary: var(--coa-color-dark-blue);
+  --coa-text-secondary: var(--coa-color-dark-gray);
+  --coa-text-inverse: var(--coa-color-white);
+  --coa-border-subtle: var(--coa-color-light-gray);
+  --coa-focus-ring: var(--coa-color-cyan);
+
+  /* Replace with official Austin brand fonts once authorized from the DAM font collection. */
+  --coa-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.coa-theme {
+  background: var(--coa-bg-page);
+  color: var(--coa-text-primary);
+  font-family: var(--coa-font-sans);
+}
+
+.coa-surface {
+  background: var(--coa-bg-surface);
+  color: var(--coa-text-primary);
+  border: 1px solid var(--coa-border-subtle);
+  border-radius: 0.75rem;
+}
+
+.coa-button {
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 0.75rem 1rem;
+}
+
+.coa-button:focus-visible {
+  outline: 3px solid var(--coa-focus-ring);
+  outline-offset: 3px;
+}
+
+.coa-button--primary {
+  background: var(--coa-brand-primary);
+  color: var(--coa-text-inverse);
+}
+
+.coa-button--secondary {
+  background: var(--coa-brand-secondary-accessible);
+  color: var(--coa-text-inverse);
+}
+
+.coa-callout--info {
+  background: var(--coa-color-light-blue);
+  color: var(--coa-text-primary);
+  border-left: 0.375rem solid var(--coa-brand-primary);
+}
+
+.coa-callout--success {
+  background: var(--coa-color-light-green);
+  color: var(--coa-text-primary);
+  border-left: 0.375rem solid var(--coa-brand-secondary-accessible);
+}

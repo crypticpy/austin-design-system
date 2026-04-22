@@ -1,0 +1,522 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "City of Austin brand tokens extracted from the visible Austin Brand Guidelines portal home page. Logo/font binaries are intentionally not bundled; use the official DAM links in assets/source-manifest.json.",
+  "color": {
+    "extended": {
+      "red": {
+        "$type": "color",
+        "$value": "#F83125",
+        "$description": "Extended palette. Use for warnings/errors when context makes meaning explicit.",
+        "$extensions": {
+          "name": "Red",
+          "rgb": [
+            248,
+            49,
+            37
+          ],
+          "cmyk": [
+            0,
+            93,
+            94,
+            0
+          ],
+          "pms": "Bright Red C",
+          "contrast": {
+            "onWhite": 3.85,
+            "onBlack": 5.46,
+            "onFadedWhite": 3.57
+          },
+          "contrastTextGuidance": {
+            "white": "large only",
+            "black": "AA",
+            "fadedWhite": "large only"
+          }
+        }
+      },
+      "orange": {
+        "$type": "color",
+        "$value": "#FF8F00",
+        "$description": "Extended palette. Use for highlights and status accents with dark text.",
+        "$extensions": {
+          "name": "Orange",
+          "rgb": [
+            255,
+            143,
+            0
+          ],
+          "cmyk": [
+            0,
+            52,
+            100,
+            0
+          ],
+          "pms": "2013",
+          "contrast": {
+            "onWhite": 2.29,
+            "onBlack": 9.18,
+            "onFadedWhite": 2.12
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "#FFC600",
+        "$description": "Extended palette. Use for attention surfaces with dark text.",
+        "$extensions": {
+          "name": "Yellow",
+          "rgb": [
+            255,
+            198,
+            0
+          ],
+          "cmyk": [
+            0,
+            22,
+            100,
+            0
+          ],
+          "pms": "7548",
+          "contrast": {
+            "onWhite": 1.58,
+            "onBlack": 13.33,
+            "onFadedWhite": 1.46
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": "#009CDE",
+        "$description": "Extended palette. Use for secondary informational accents; pair with dark text or use as non-text accent.",
+        "$extensions": {
+          "name": "Cyan",
+          "rgb": [
+            0,
+            156,
+            222
+          ],
+          "cmyk": [
+            75,
+            24,
+            0,
+            0
+          ],
+          "pms": "2925",
+          "contrast": {
+            "onWhite": 3.08,
+            "onBlack": 6.81,
+            "onFadedWhite": 2.86
+          },
+          "contrastTextGuidance": {
+            "white": "large only",
+            "black": "AA",
+            "fadedWhite": "fail"
+          }
+        }
+      },
+      "purple": {
+        "$type": "color",
+        "$value": "#9F3CC9",
+        "$description": "Extended palette. Use for specialty accents where brand blue/green are insufficient.",
+        "$extensions": {
+          "name": "Purple",
+          "rgb": [
+            159,
+            60,
+            201
+          ],
+          "cmyk": [
+            21,
+            70,
+            0,
+            21
+          ],
+          "pms": "7442",
+          "contrast": {
+            "onWhite": 5.3,
+            "onBlack": 3.96,
+            "onFadedWhite": 4.91
+          },
+          "contrastTextGuidance": {
+            "white": "AA",
+            "black": "large only",
+            "fadedWhite": "AA"
+          }
+        }
+      },
+      "light-gray": {
+        "$type": "color",
+        "$value": "#C6C5C4",
+        "$description": "Neutral supporting color for borders and subtle dividers. Avoid as body text.",
+        "$extensions": {
+          "name": "Light Gray",
+          "rgb": [
+            198,
+            197,
+            196
+          ],
+          "cmyk": [
+            22,
+            18,
+            19,
+            0
+          ],
+          "pms": "420",
+          "contrast": {
+            "onWhite": 1.72,
+            "onBlack": 12.18,
+            "onFadedWhite": 1.6
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      },
+      "brown": {
+        "$type": "color",
+        "$value": "#8F5201",
+        "$description": "Extended palette. Use sparingly as a tertiary accent.",
+        "$extensions": {
+          "name": "Brown",
+          "rgb": [
+            143,
+            82,
+            1
+          ],
+          "cmyk": [
+            32,
+            68,
+            100,
+            25
+          ],
+          "pms": "1535",
+          "contrast": {
+            "onWhite": 6.22,
+            "onBlack": 3.38,
+            "onFadedWhite": 5.76
+          },
+          "contrastTextGuidance": {
+            "white": "AA",
+            "black": "large only",
+            "fadedWhite": "AA"
+          }
+        }
+      },
+      "dark-gray": {
+        "$type": "color",
+        "$value": "#636262",
+        "$description": "Neutral body/supporting text color when not using Dark Blue. Check contrast for smaller text.",
+        "$extensions": {
+          "name": "Dark Gray",
+          "rgb": [
+            99,
+            98,
+            98
+          ],
+          "cmyk": [
+            60,
+            53,
+            52,
+            22
+          ],
+          "pms": "4195",
+          "contrast": {
+            "onWhite": 6.08,
+            "onBlack": 3.45,
+            "onFadedWhite": 5.63
+          },
+          "contrastTextGuidance": {
+            "white": "AA",
+            "black": "large only",
+            "fadedWhite": "AA"
+          }
+        }
+      },
+      "black": {
+        "$type": "color",
+        "$value": "#000000",
+        "$description": "Reserved neutral. Prefer Dark Blue for brand voice unless pure black is required.",
+        "$extensions": {
+          "name": "Black",
+          "rgb": [
+            0,
+            0,
+            0
+          ],
+          "cmyk": [
+            100,
+            100,
+            100,
+            100
+          ],
+          "pms": null,
+          "contrast": {
+            "onWhite": 21.0,
+            "onBlack": 1.0,
+            "onFadedWhite": 19.46
+          },
+          "contrastTextGuidance": {
+            "white": "AAA",
+            "black": "fail",
+            "fadedWhite": "AAA"
+          }
+        }
+      }
+    },
+    "official": {
+      "logo-blue": {
+        "$type": "color",
+        "$value": "#44499C",
+        "$description": "Primary brand blue. Use for brand identity, headers, primary accents, and dark-on-light emphasis.",
+        "$extensions": {
+          "name": "Logo Blue",
+          "rgb": [
+            68,
+            73,
+            156
+          ],
+          "cmyk": [
+            87,
+            83,
+            1,
+            0
+          ],
+          "pms": "2117C",
+          "contrast": {
+            "onWhite": 7.84,
+            "onBlack": 2.68,
+            "onFadedWhite": 7.26
+          },
+          "contrastTextGuidance": {
+            "white": "AAA",
+            "black": "fail",
+            "fadedWhite": "AAA"
+          }
+        }
+      },
+      "logo-green": {
+        "$type": "color",
+        "$value": "#009F4D",
+        "$description": "Primary brand green. Use for brand identity, growth/service cues, and paired logo applications. Use cautiously for white text.",
+        "$extensions": {
+          "name": "Logo Green",
+          "rgb": [
+            0,
+            159,
+            77
+          ],
+          "cmyk": [
+            84,
+            10,
+            98,
+            1
+          ],
+          "pms": "7482C",
+          "contrast": {
+            "onWhite": 3.46,
+            "onBlack": 6.07,
+            "onFadedWhite": 3.21
+          },
+          "contrastTextGuidance": {
+            "white": "large only",
+            "black": "AA",
+            "fadedWhite": "large only"
+          }
+        }
+      },
+      "faded-white": {
+        "$type": "color",
+        "$value": "#F7F6F5",
+        "$description": "Warm off-white page background and neutral surface color.",
+        "$extensions": {
+          "name": "Faded White",
+          "rgb": [
+            247,
+            246,
+            245
+          ],
+          "cmyk": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pms": null,
+          "contrast": {
+            "onWhite": 1.08,
+            "onBlack": 19.46,
+            "onFadedWhite": 1.0
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      }
+    },
+    "supporting": {
+      "compliant-green": {
+        "$type": "color",
+        "$value": "#008743",
+        "$description": "Accessible green intended for text and UI states where Logo Green is too light.",
+        "$extensions": {
+          "name": "Compliant Green",
+          "rgb": [
+            0,
+            135,
+            67
+          ],
+          "cmyk": [
+            88,
+            22,
+            99,
+            8
+          ],
+          "pms": null,
+          "contrast": {
+            "onWhite": 4.62,
+            "onBlack": 4.55,
+            "onFadedWhite": 4.28
+          },
+          "contrastTextGuidance": {
+            "white": "AA",
+            "black": "AA",
+            "fadedWhite": "large only"
+          }
+        }
+      },
+      "dark-blue": {
+        "$type": "color",
+        "$value": "#22254E",
+        "$description": "Primary text, deep surfaces, headers, navigation, and high-contrast brand grounding.",
+        "$extensions": {
+          "name": "Dark Blue",
+          "rgb": [
+            34,
+            37,
+            78
+          ],
+          "cmyk": [
+            96,
+            91,
+            39,
+            38
+          ],
+          "pms": "3524C",
+          "contrast": {
+            "onWhite": 14.56,
+            "onBlack": 1.44,
+            "onFadedWhite": 13.49
+          },
+          "contrastTextGuidance": {
+            "white": "AAA",
+            "black": "fail",
+            "fadedWhite": "AAA"
+          }
+        }
+      },
+      "dark-green": {
+        "$type": "color",
+        "$value": "#005027",
+        "$description": "Deep green for text, status, and strong brand accents.",
+        "$extensions": {
+          "name": "Dark Green",
+          "rgb": [
+            0,
+            80,
+            39
+          ],
+          "cmyk": [
+            90,
+            40,
+            100,
+            43
+          ],
+          "pms": "3537C",
+          "contrast": {
+            "onWhite": 9.65,
+            "onBlack": 2.18,
+            "onFadedWhite": 8.94
+          },
+          "contrastTextGuidance": {
+            "white": "AAA",
+            "black": "fail",
+            "fadedWhite": "AAA"
+          }
+        }
+      },
+      "light-blue": {
+        "$type": "color",
+        "$value": "#DCF2FD",
+        "$description": "Light background tint. Use with dark text only; do not rely on as a print spot color.",
+        "$extensions": {
+          "name": "Light Blue",
+          "rgb": [
+            220,
+            242,
+            253
+          ],
+          "cmyk": [
+            12,
+            0,
+            0,
+            0
+          ],
+          "pms": "N/A - matches appear too bright to print",
+          "contrast": {
+            "onWhite": 1.16,
+            "onBlack": 18.16,
+            "onFadedWhite": 1.07
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      },
+      "light-green": {
+        "$type": "color",
+        "$value": "#DFF0E3",
+        "$description": "Light background tint. Use with dark text only; do not rely on as a print spot color.",
+        "$extensions": {
+          "name": "Light Green",
+          "rgb": [
+            222,
+            240,
+            227
+          ],
+          "cmyk": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "pms": "N/A - matches appear too bright to print",
+          "contrast": {
+            "onWhite": 1.19,
+            "onBlack": 17.71,
+            "onFadedWhite": 1.1
+          },
+          "contrastTextGuidance": {
+            "white": "fail",
+            "black": "AAA",
+            "fadedWhite": "fail"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@austin/design-system-source",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown, design tokens, Claude Code skills, and implementation helpers extracted from the City of Austin brand guide portal.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-tokens.mjs",
+    "audit:contrast": "node scripts/audit-contrast.mjs",
+    "check": "npm run validate && npm run audit:contrast"
+  },
+  "exports": {
+    "./colors": "./src/colors.ts",
+    "./theme": "./src/theme.ts",
+    "./css": "./styles/austin.css",
+    "./tailwind": "./tailwind/austin.preset.cjs",
+    "./tokens": "./tokens/austin.tokens.json"
+  },
+  "devDependencies": {}
+}
